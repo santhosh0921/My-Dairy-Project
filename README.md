@@ -64,7 +64,7 @@ git clone https://github.com/yourusername/post-feed-page.git
 
 ## 👩‍💻 Author
 
-K Tejashwini
+S SANTHOSH KUMAR
 MCA Final Year | Aspiring MERN Stack Developer
 
 ---
